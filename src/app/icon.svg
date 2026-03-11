@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="120" fill="#fdfbf7" />
+  <circle cx="256" cy="256" r="180" fill="#166534" />
+  <!-- A subtle leaf path overlapping the circle -->
+  <path d="M 256 76 C 350 156 400 256 256 436 C 112 256 160 156 256 76 Z" fill="#4ade80" opacity="0.3"/>
+  <!-- The A.K initials -->
+  <text x="256" y="325" font-family="system-ui, sans-serif" font-weight="900" font-size="160" fill="#fdfbf7" text-anchor="middle" letter-spacing="-5">A.K</text>
+</svg>
